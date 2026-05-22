@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elimina Account — Risikino</title>
+  <meta name="description" content="Scopri come eliminare il tuo account Risikino e tutti i dati associati." />
+  <meta name="author" content="Risikino" />
+  <meta name="robots" content="index, follow" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <link rel="canonical" href="https://risikino.app/elimina-account" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://risikino.app/elimina-account" />
+  <meta property="og:title" content="Elimina Account — Risikino" />
+  <meta property="og:description" content="Scopri come eliminare il tuo account Risikino e tutti i dati associati." />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:site_name" content="Risikino" />
+
+  <!-- Apple / PWA -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Risikino" />
+
+  <meta name="theme-color" content="#F5F1EA" />
+  <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192" />
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="shortcut icon" href="/favicon-192.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="shortcut icon" href="favicon.svg" />
+  <script>
+    (function(){
+      var saved = localStorage.getItem('risikino-theme');
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', dark ? '#14110C' : '#F5F1EA');
+    })();
+  </script>
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Paper texture layer -->
+  <div class="paper-bg" aria-hidden="true">
+    <svg class="topo-svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <pattern id="hexGrid" x="0" y="0" width="56" height="48.5" patternUnits="userSpaceOnUse">
+          <path d="M28 0 L56 16 L56 48 L28 65 L0 48 L0 16 Z" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.4"/>
+        </pattern>
+      </defs>
+      <rect width="1600" height="1000" fill="url(#hexGrid)" color="#8C7558"/>
+    </svg>
+    <svg class="topo-contours" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+      <g fill="none" stroke="#8C7558" stroke-width="1" opacity="0.18">
+        <path d="M-50,120 Q300,60 600,180 T1250,140 T1700,200"/>
+        <path d="M-50,260 Q350,220 650,320 T1300,280 T1700,340"/>
+        <path d="M-50,420 Q280,380 560,460 T1200,440 T1700,500"/>
+        <path d="M-50,600 Q340,540 700,640 T1350,600 T1700,680"/>
+        <path d="M-50,780 Q280,720 620,820 T1250,780 T1700,860"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" id="nav-logo-link">
+        <span class="logo-mark">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <rect class="logo-bg" width="100" height="100" rx="22"/>
+            <g fill="#C8982E" transform="translate(5,28.6) scale(0.066)">
+              <path d="M289,23.54c1.47-10.34,14.12-22.15,24.51-23.48l289.03-.06c13.82,2.03,23.72,11.25,26.04,25.1l296.82.05c18.12,2.34,27.53,17.35,25.6,34.9l386.42.08c11.74,2.61,24.13,10.41,25.59,23.41,1.15,10.2,1.34,45.03-.46,54.55-1.29,6.81-7.66,15.04-13.86,18.14-.94.47-6.8,2.82-7.18,2.82h-41.5v35.5c0,9.47-18.07,22.92-27.92,20.85l-205.07-.35c-.47,1.92.71,1.93,1.68,2.81,31.79,28.93,55.73,71.19,67.58,112.42,45.06,156.71-74.83,312.52-234.72,318.81H241.47c-184.92-11.05-302.02-208.96-208.63-374.71,35.61-63.21,102.12-111.57,173.94-124.06,27.39-4.76,54.46-4.63,82.23-4.27V23.55h-.01Z"/>
+              <path d="M978.59,288.48c67.39,59.39,63.83,165.7-6.7,220.96-30.65,24.01-63.15,30.74-101.35,31.65-200.94,4.78-403.7-3.72-605.09,0-66.26-1.15-124.66-42.29-142.17-106.83-24.8-91.44,43.92-179.79,137.27-182.76l622.4.02c34.87.2,69.63,14.05,95.64,36.97h0Z"/>
+              <path d="M338.65,326.39c47.28,47.28,34.1,125.29-24.14,156.66-68.43,36.85-152.71-19.37-144.49-96.5,8.59-80.68,110.5-118.29,168.63-60.16Z"/>
+              <path d="M954.59,457.63c-49.46,61.76-149.96,42.04-171.85-33.83-23.85-82.68,64.4-153.92,140.75-114.75,54.84,28.14,69.65,100.45,31.1,148.58Z"/>
+            </g>
+          </svg>
+        </span>
+        <span class="logo-text">Risikino</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#features" class="nav-link">Come funziona</a></li>
+        <li><a href="index.html#carretti" class="nav-link">Carretti</a></li>
+        <li><a href="index.html#download" class="nav-link nav-cta">Scarica</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Cambia tema">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <nav class="mobile-nav">
+      <a href="index.html#features" class="mobile-link">Come funziona</a>
+      <a href="index.html#carretti" class="mobile-link">Carretti</a>
+      <a href="index.html#diario" class="mobile-link">Diario</a>
+      <a href="index.html#download" class="mobile-link mobile-link-cta">Scarica gratis</a>
+    </nav>
+    <button class="menu-close-btn" id="mobile-close" aria-label="Chiudi menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M18 6L6 18M6 6l12 12"/>
+      </svg>
+    </button>
+  </div>
+
+  <main class="legal-page">
+
+    <a href="index.html" class="legal-back">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M19 12H5M12 5l-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      Torna alla home
+    </a>
+
+    <span class="legal-tag is-warn">Account</span>
+    <h1 class="legal-title">Eliminazione Account</h1>
+    <p class="legal-meta">Ultimo aggiornamento: 17 aprile 2026</p>
+
+    <div class="legal-body">
+
+      <p>Hai il diritto di eliminare il tuo account Risikino e tutti i dati personali a esso associati in qualsiasi momento, senza dover fornire alcuna motivazione.</p>
+
+      <div class="warn-box">
+        <span class="warn-icon">⚠</span>
+        <p><strong>Attenzione:</strong> l'eliminazione dell'account è un'operazione permanente e irreversibile. Tutte le tue partite, statistiche, preferenze e dati di profilo verranno eliminati definitivamente e non potranno essere recuperati.</p>
+      </div>
+
+      <h2>Cosa viene eliminato</h2>
+      <p>Con la cancellazione dell'account vengono rimossi in modo permanente:</p>
+      <ul>
+        <li>Il profilo utente (nome, email, avatar)</li>
+        <li>Tutte le partite registrate e il relativo storico</li>
+        <li>Le statistiche personali (win rate, punteggi, classifiche)</li>
+        <li>I gruppi di gioco creati o a cui partecipi</li>
+        <li>Le preferenze e impostazioni dell'app</li>
+        <li>Eventuali badge e achievement ottenuti</li>
+      </ul>
+
+      <div class="info-box">
+        <p><strong>Nota:</strong> i dati vengono rimossi definitivamente dai nostri sistemi entro <strong>30 giorni</strong> dalla richiesta. Eventuali copie di backup vengono purgate nel successivo ciclo di manutenzione.</p>
+      </div>
+
+      <h2>Metodo 1 — Dall'app (scelta consigliata)</h2>
+      <p>Puoi eliminare il tuo account direttamente dall'app Risikino seguendo questi passaggi:</p>
+      <ol class="steps-list">
+        <li>
+          <span class="step-num-circle">1</span>
+          <span class="step-text"><strong>Apri l'app Risikino</strong>Accedi con il tuo account se non sei già connesso.</span>
+        </li>
+        <li>
+          <span class="step-num-circle">2</span>
+          <span class="step-text"><strong>Vai al tuo Profilo</strong>Tocca l'icona del profilo in basso a destra nella barra di navigazione.</span>
+        </li>
+        <li>
+          <span class="step-num-circle">3</span>
+          <span class="step-text"><strong>Apri le Impostazioni</strong>Tocca l'icona ⚙ in alto a destra nella schermata del profilo.</span>
+        </li>
+        <li>
+          <span class="step-num-circle">4</span>
+          <span class="step-text"><strong>Seleziona "Elimina Account"</strong>Scorri in fondo alla pagina delle impostazioni e tocca "Elimina Account".</span>
+        </li>
+        <li>
+          <span class="step-num-circle">5</span>
+          <span class="step-text"><strong>Conferma l'eliminazione</strong>Leggi il riepilogo di ciò che verrà eliminato e conferma toccando "Sì, elimina il mio account". Potrebbe essere richiesta la riautenticazione.</span>
+        </li>
+      </ol>
+
+      <h2>Metodo 2 — Tramite email</h2>
+      <p>Se non riesci ad accedere all'app o preferisci procedere via email, invia una richiesta di eliminazione all'indirizzo:</p>
+      <a href="mailto:elimina@risikino.app?subject=Richiesta%20eliminazione%20account&body=Ciao%2C%0A%0AVorrei%20richiedere%20l'eliminazione%20del%20mio%20account%20Risikino%20e%20di%20tutti%20i%20dati%20associati.%0A%0AEmail%20account%3A%20[inserisci%20qui%20la%20tua%20email]%0A%0AGrazie." class="email-cta">
+        <span class="email-cta-icon">✉</span>
+        elimina@risikino.app
+      </a>
+      <p style="margin-top:16px;">Nella tua email indica:</p>
+      <ul>
+        <li>L'indirizzo email associato al tuo account Risikino</li>
+        <li>Il nome utente (se lo ricordi)</li>
+        <li>L'oggetto: <em>"Richiesta eliminazione account"</em></li>
+      </ul>
+      <p>Ti risponderemo entro <strong>48 ore</strong> per confermare la presa in carico della richiesta. L'eliminazione sarà completata entro 30 giorni.</p>
+
+      <h2>Cosa succede dopo l'eliminazione</h2>
+      <ul>
+        <li>Non potrai più accedere all'app con quelle credenziali</li>
+        <li>I tuoi dati non saranno più visibili ad altri giocatori</li>
+        <li>Se hai usato Google Sign-In, la revoca dell'accesso avviene automaticamente</li>
+        <li>Potrai creare un nuovo account in qualsiasi momento con la stessa email</li>
+      </ul>
+
+      <h2>Hai ripensato?</h2>
+      <p>Se vuoi continuare a usare Risikino ma desideri solo cancellare alcune partite o resettare le statistiche, puoi farlo dall'app senza dover eliminare l'account. Vai in <strong>Impostazioni → Gestione Dati</strong> per le opzioni disponibili.</p>
+
+      <h2>Contatti</h2>
+      <p>Per qualsiasi dubbio o problema con la cancellazione dell'account, non esitare a contattarci:</p>
+      <p><a href="mailto:support@risikino.app">support@risikino.app</a></p>
+      <p>Faremo del nostro meglio per risponderti entro 48 ore nei giorni lavorativi.</p>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <rect class="logo-bg" width="100" height="100" rx="22"/>
+            <g fill="#C8982E" transform="translate(5,28.6) scale(0.066)">
+              <path d="M289,23.54c1.47-10.34,14.12-22.15,24.51-23.48l289.03-.06c13.82,2.03,23.72,11.25,26.04,25.1l296.82.05c18.12,2.34,27.53,17.35,25.6,34.9l386.42.08c11.74,2.61,24.13,10.41,25.59,23.41,1.15,10.2,1.34,45.03-.46,54.55-1.29,6.81-7.66,15.04-13.86,18.14-.94.47-6.8,2.82-7.18,2.82h-41.5v35.5c0,9.47-18.07,22.92-27.92,20.85l-205.07-.35c-.47,1.92.71,1.93,1.68,2.81,31.79,28.93,55.73,71.19,67.58,112.42,45.06,156.71-74.83,312.52-234.72,318.81H241.47c-184.92-11.05-302.02-208.96-208.63-374.71,35.61-63.21,102.12-111.57,173.94-124.06,27.39-4.76,54.46-4.63,82.23-4.27V23.55h-.01Z"/>
+              <path d="M978.59,288.48c67.39,59.39,63.83,165.7-6.7,220.96-30.65,24.01-63.15,30.74-101.35,31.65-200.94,4.78-403.7-3.72-605.09,0-66.26-1.15-124.66-42.29-142.17-106.83-24.8-91.44,43.92-179.79,137.27-182.76l622.4.02c34.87.2,69.63,14.05,95.64,36.97h0Z"/>
+              <path d="M338.65,326.39c47.28,47.28,34.1,125.29-24.14,156.66-68.43,36.85-152.71-19.37-144.49-96.5,8.59-80.68,110.5-118.29,168.63-60.16Z"/>
+              <path d="M954.59,457.63c-49.46,61.76-149.96,42.04-171.85-33.83-23.85-82.68,64.4-153.92,140.75-114.75,54.84,28.14,69.65,100.45,31.1,148.58Z"/>
+            </g>
+          </svg>
+        </span>
+        <span class="logo-text">Risikino</span>
+      </div>
+      <p class="footer-tagline">Fatto da chi ama il risiko <em>per chi ama il risiko</em>.</p>
+      <div class="footer-links">
+        <a href="privacy.html" class="footer-link">Privacy Policy</a>
+        <span class="footer-sep">·</span>
+        <a href="elimina-account.html" class="footer-link">Elimina Account</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
