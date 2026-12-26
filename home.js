@@ -187,12 +187,23 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.querySelec
  ['Punti Elo','«Ho perso punti?»','Punti Elo','Il grafico']
  ];
  let active=0,playing=!motion.matches,visible=false,elapsed=0,last=0,frame=0;
- if(location.hostname==='127.0.0.1' || location.hostname==='localhost'){
-  fetch(video.src).then(r=>r.blob()).then(blob=>{
-   const t=video.currentTime;
-   video.src=URL.createObjectURL(blob);
-   video.currentTime=t;sync()
-  }).catch(()=>{})
+ // Cloudflare can serve the entire MP4 even for a byte-range request.
+ // Give browsers a seekable local copy using the existing HTTP cache.
+ if(location.protocol.startsWith('http')){
+  const src=video.currentSrc||video.src;
+  const ready=async()=>{
+   if(video.seekable.length && video.seekable.end(0)>=video.duration-.1)return;
+   try{
+    const response=await fetch(src,{cache:'force-cache'});
+    if(!response.ok)return;
+    const blob=await response.blob();
+    if(blob.size<10000)return;
+    const t=video.currentTime;
+    video.src=URL.createObjectURL(blob);
+    video.currentTime=t;sync()
+   }catch{}
+  };
+  if(video.readyState>=1)ready();else video.addEventListener('loadedmetadata',ready,{once:true});
  }
  function animate(el,frames,time){if(!motion.matches)el.animate(frames,{duration:time,easing:'cubic-bezier(.18,.8,.25,1)'})}
  function select(i,dir=1){
